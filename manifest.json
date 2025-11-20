@@ -1,0 +1,6 @@
+{
+"name": "Piano Trainer",
+"short_name": "Piano",
+"start_url": "index.html",
+"display": "standalone"
+}
